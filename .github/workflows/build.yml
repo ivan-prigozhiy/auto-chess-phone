@@ -12,8 +12,8 @@ jobs:
       - name: Grant execute permission for gradlew
         run: chmod +x gradlew
       - name: Build with Gradle
-        run: ./gradlew assembleArm64Release
+        run: ./gradlew assembleUniversalRelease
       - uses: actions/upload-artifact@v4
         with:
-          name: AutoChess-arm64
-          path: app/build/outputs/apk/arm64/release/*.apk
+          name: AutoChess-universal
+          path: app/build/outputs/apk/universal/release/*.apk
